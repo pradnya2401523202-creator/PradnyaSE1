@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f4fbf7; /* light mint background */
+  color: #2f4f45;
+}
+
+/* Navbar */
+header {
+  background: linear-gradient(
+    90deg,
+    #e3f4ec, /* mint green */
+    #fdecef  /* very light pink */
+  );
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #2f4f45;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  color: #2f4f45;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #7fb8a1; /* soft green hover */
+}
+
+/* Hero Section */
+.hero {
+  height: 90vh;
+  background: linear-gradient(
+    120deg,
+    #dff3ea, /* visible mint green */
+    #fdecef  /* light pastel pink */
+  );
+  color: #2f4f45;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  animation: fadeIn 1.5s ease;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  transition: transform 0.3s ease;
+}
+
+.hero h2:hover {
+  transform: scale(1.05);
+}
+
+.hero p {
+  margin: 15px 0;
+}
+
+/* Button */
+.btn {
+  padding: 12px 25px;
+  background: #dff3ea; /* mint button */
+  color: #2f4f45;
+  text-decoration: none;
+  border-radius: 25px;
+  border: 1px solid #b7dfcf;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #fdecef;
+  transform: translateY(-3px);
+}
+
+/* Reviews Section */
+.reviews {
+  padding: 60px 20px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.section-title {
+  margin-bottom: 40px;
+  color: #2f4f45;
+}
+
+.review-cards {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: linear-gradient(
+    160deg,
+    #ffffff,
+    #eaf7f2 /* soft green tint */
+  );
+  width: 260px;
+  padding: 25px;
+  margin: 15px;
+  border-radius: 14px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 22px rgba(0,0,0,0.12);
+}
+
+/* Contact */
+.contact {
+  background: linear-gradient(
+    120deg,
+    #dff3ea,
+    #fdecef
+  );
+  color: #2f4f45;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(
+    90deg,
+    #e3f4ec,
+    #fdecef
+  );
+  color: #2f4f45;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .review-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero h2 {
+    font-size: 2rem;
+  }
+}
